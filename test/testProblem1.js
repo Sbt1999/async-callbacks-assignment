@@ -14,6 +14,6 @@ getUserData(1, function(err, user){
             if(err) return console.error(err);
             console.log(result);
             
-        })
-    })
+        });
+    });
 })
