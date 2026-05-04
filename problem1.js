@@ -13,7 +13,7 @@ Write a function processUserData(user, callback)
 
 Wait 1 second.
 Return "Welcome, John Doe! Your age is 25.".
-Chain them: getUserData(1, ...) → processUserData(...) → print result.
+Chain them: getUserData(1, ...) → processUserData(...) → print result
 
 Handle errors at any stage.
 
