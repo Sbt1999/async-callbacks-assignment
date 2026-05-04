@@ -7,7 +7,7 @@ Tasks
 Write a function readFile(fileName, callback)
 
 Wait 2 seconds.
-If fileName === "data.txt" → return "hello world".
+If fileName === "data.txt" → return "hello world"
 Else return an error "File not found".
 Write a function toUpperCase(data, callback)
 
