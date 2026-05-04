@@ -16,4 +16,4 @@ readFile("data.txt", (err, data) => {
 
         });
     });
-});
+})
